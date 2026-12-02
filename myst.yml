@@ -138,6 +138,9 @@ project:
       - file: lectures/module8-4_cfd.ipynb
         level: 0 # for chapter
 
+      - file: lectures/module8-5_fem.ipynb
+        level: 0 # for chapter
+
   toc:
     - file: index.md
     - file: syllabus.md
@@ -180,6 +183,7 @@ project:
         - file: lectures/module8-2_odes.ipynb
         - file: lectures/module8-3_stiff_equations.ipynb
         - file: lectures/module8-4_cfd.ipynb
+        - file: lectures/module8-5_fem.ipynb
 
 site:
   options:
