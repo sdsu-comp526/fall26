@@ -141,6 +141,15 @@ project:
       - file: lectures/module8-5_fem.ipynb
         level: 0 # for chapter
 
+      - file: lectures/module8-6_careers.md
+        level: 0 # for chapter
+
+      - file: lectures/module8-7_extra_sparse_la.ipynb
+        level: 0 # for chapter
+
+      - file: lectures/module8-8_extra-fast_transforms.ipynb
+        level: 0 # for chapter
+
   toc:
     - file: index.md
     - file: syllabus.md
@@ -184,6 +193,9 @@ project:
         - file: lectures/module8-3_stiff_equations.ipynb
         - file: lectures/module8-4_cfd.ipynb
         - file: lectures/module8-5_fem.ipynb
+        - file: lectures/module8-6_careers.md
+        - file: lectures/module8-7_extra_sparse_la.ipynb
+        - file: lectures/module8-8_extra-fast_transforms.ipynb
 
 site:
   options:
