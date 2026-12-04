@@ -124,4 +124,13 @@
   <url>
     <loc>http://localhost:3000/lectures/module8-5-fem</loc>
   </url>
+  <url>
+    <loc>http://localhost:3000/lectures/module8-6-careers</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/lectures/module8-7-extra-sparse-la</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/lectures/module8-8-extra-fast-transforms</loc>
+  </url>
 </urlset>
