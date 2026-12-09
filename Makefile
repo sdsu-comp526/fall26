@@ -10,7 +10,7 @@ check:
 	jupyter book build --html --strict
 
 pdf:
-	jupyter book build --pdf
+	jupyter book build --pdf --execute
 
 publish: build
 	ghp-import -n -p -f _build/html
